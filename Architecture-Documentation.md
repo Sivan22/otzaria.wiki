@@ -1,6 +1,7 @@
 # Otzaria - Architecture Documentation
 
 ## Overview
+
 Otzaria is a Flutter application for managing and displaying Hebrew texts and books. The application follows a layered architecture with multiple data providers and state management solutions.
 
 ## Core Components
@@ -209,6 +210,9 @@ graph LR
 
 ### 4. Localization
 - Add English localization
+
+### 5. Test Coverage
+- Add unit tests
 
 
 
